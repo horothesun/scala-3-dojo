@@ -2,8 +2,8 @@ pull_request_rules:
 
 - name: Automatically approve bot PRs
   conditions: &base_merge_conditions
-  - status-success=tests
-  - status-success=lint
+  - check-success=tests
+  - check-success=lint
   - or:
     - author=horothesun-scala-steward[bot]
     - author=horothesun-renovate[bot]
